@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Generador de Currículum Vitae</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<div class="card">
+
+    <div class="header">
+        <h1>Generador de Currículum Vitae</h1>
+    </div>
+
+    <form id="cvForm">
+
+        <div class="section">
+            <h3>Información Personal</h3>
+
+            <div class="row">
+                <input type="text" id="nombre" placeholder="Nombre completo" required>
+                <input type="text" id="email" placeholder="Correo electrónico" required>
+            </div>
+
+            <div class="row">
+                <select id="pais">
+                    <option value="+52">México (+52)</option>
+                    <option value="+1">Estados Unidos (+1)</option>
+                    <option value="+34">España (+34)</option>
+                    <option value="+57">Colombia (+57)</option>
+                    <option value="+54">Argentina (+54)</option>
+                    <option value="+502">Guatemala (+502)</option>
+                </select>
+
+                <input type="text" id="telefono" placeholder="Teléfono" required>
+            </div>
+        </div>
+
+        <div class="section">
+            <h3>Perfil Profesional</h3>
+            <textarea id="perfil" placeholder="Describe tu perfil profesional" required></textarea>
+        </div>
+
+        <div class="section">
+            <h3>Experiencia Laboral</h3>
+            <textarea id="experiencia" placeholder="Empresa - Puesto - Logros principales" required></textarea>
+        </div>
+
+        <div class="section">
+            <h3>Educación</h3>
+            <textarea id="educacion" placeholder="Institución - Título - Año" required></textarea>
+        </div>
+
+        <div class="section">
+            <h3>Fotografía</h3>
+            <input type="file" id="foto" accept="image/*">
+            <div class="preview">
+                <img id="previewFoto">
+            </div>
+        </div>
+
+        <!-- 🔧 CAMBIO IMPORTANTE AQUÍ -->
+        <button type="button" id="generateBtn">Descargar CV Profesional</button>
+
+    </form>
+
+</div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+<script src="script.js"></script>
+
+</body>
+</html>
